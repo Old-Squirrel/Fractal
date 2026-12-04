@@ -109,10 +109,10 @@ class FractalScriptFactory extends Factory
                 'slug'              => 'sierpinsky-triangle',
                 'description'       => 'A legendary fixed geometric fractal created by recursively subtracting central triangles from an equilateral base. It showcases infinite self-similarity at any zoom level.',
                 'control_elements'  => json_encode([
-                    'partials' => 'velocity-color',
+                    'partials' => 'velocity-color-counter-divider',
                 ])
             ],
-[
+            [
                 'title'             => 'Fractal Flame',
                 'slug'              => 'fractal-flame',
                 'description'       => 'An advanced implementation of Scott Draves\' Fractal Flame IFS. It maps non-linear functions onto an accumulative particle grid, producing rich, luminous plasma filaments with multi-color blending and variable contrast.',

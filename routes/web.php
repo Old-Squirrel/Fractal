@@ -6,11 +6,13 @@ use Illuminate\Support\Facades\Route;
 use Laravel\Fortify\Features;
 use Livewire\Volt\Volt;
 
+// Route::get('/', function () {
+//     return view('fractals.index');
+// })->name('home');
+
 Route::get('/', function () {
-    return view('welcome');
+    return to_route('fractals');
 })->name('home');
-
-
 
 Route::group(['prefix' => 'fractal-scripts'], function () {
     Route::get('/', [FractalScriptController::class, 'index'])->name('fractals');

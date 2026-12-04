@@ -28,6 +28,6 @@ class DatabaseSeeder extends Seeder
         // div dev
         //di.v.d.company@gmail.com
         //companyGmailPass
-        FractalScript::factory(9)->create();
+        FractalScript::factory(10)->create();
     }
 }
